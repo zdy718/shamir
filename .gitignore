@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+demo/vault/
+*.recovered
+recovered*
+shares/
+holder_*.json

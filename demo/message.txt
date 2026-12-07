@@ -1,0 +1,2 @@
+This is a synthetic demonstration file for ThresholdVault.
+Any three of five holders can recover it.
