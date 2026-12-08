@@ -1,4 +1,4 @@
-# ThresholdVault
+# ThresholdVault by Zi Dane Yan, Zhen Keat Chua & Ahmed Javed
 
 A small educational CLI vault: a file is encrypted with AES-256-GCM, and the key is split
 with Shamir secret sharing so that **any 3 of 5** holders can decrypt it. Feldman VSS
